@@ -16,7 +16,6 @@ head(datos)
 colSums(is.na(datos))
 summary(datos)
 
-#  Medidas descriptivas 
 # Pérdida de Peso
 mean(datos$Perdida_Peso)
 sd(datos$Perdida_Peso)
